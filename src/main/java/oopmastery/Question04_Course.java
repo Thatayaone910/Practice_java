@@ -1,5 +1,6 @@
 package oopmastery;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class Question04_Course {
@@ -10,21 +11,24 @@ public class Question04_Course {
     public Question04_Course(String courseName) {
         // TODO:
         // Store the course name
+        this.courseName = courseName;
         // Create the student list
+        this.students = new ArrayList<>();
     }
 
     public void enroll(Question04_Student student) {
         // TODO:
         // Add the student to the course
+        students.add(student);
     }
 
     public int studentCount() {
         // TODO:
-        return 0;
+        return students.size();
     }
 
     public String getCourseName() {
         // TODO:
-        return "";
+        return courseName;
     }
 }

@@ -11,6 +11,8 @@ public class Question06_User {
     ) {
         // TODO:
         // Store username and password
+        this.password = password;
+        this.username = username;
     }
 
     public boolean login(
@@ -19,6 +21,9 @@ public class Question06_User {
         // TODO:
         // Return true only if
         // the supplied password matches
+        if (this.password.equals(password)) {
+            return true;
+        }
         return false;
     }
 
@@ -31,6 +36,11 @@ public class Question06_User {
         // 1. oldPassword matches
         // 2. newPassword is not null
         // 3. newPassword is not empty
+        if(oldPassword.equals(this.password) && newPassword != null && !newPassword.isEmpty()) {
+            this.password = newPassword;
+            return true;
+        }
+
         //
         // Return true if changed
         // Return false otherwise
@@ -40,6 +50,6 @@ public class Question06_User {
 
     public String getUsername() {
         // TODO:
-        return "";
+        return username;
     }
 }

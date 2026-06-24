@@ -9,26 +9,33 @@ public class Question08_Book {
         // TODO:
         // Store the title
         // A new book should not be borrowed
+        this.title = title;
+        this.borrowed = false;
     }
 
     public void borrow() {
         // TODO:
         // Only allow borrowing if
         // the book is not already borrowed
+        if(borrowed == false){
+            borrowed = true;
+
+        }
     }
 
     public void returnBook() {
         // TODO:
         // Mark the book as returned
+        borrowed = false;
     }
 
     public boolean isBorrowed() {
         // TODO:
-        return false;
+        return borrowed;
     }
 
     public String getTitle() {
         // TODO:
-        return "";
+        return title;
     }
 }

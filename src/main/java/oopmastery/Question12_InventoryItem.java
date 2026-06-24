@@ -14,6 +14,11 @@ public class Question12_InventoryItem {
         //
         // If quantity is negative,
         // store 0 instead
+        this.name = name;
+        if(quantity < 0){
+            this.quantity = 0;
+        }
+        this.quantity = quantity;
     }
 
     public void addStock(
